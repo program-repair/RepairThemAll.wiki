@@ -22,3 +22,20 @@ SimFix | ISSTA'18 | [Shaping Program Repair Space with Existing Patches and Simi
 SketchFix | ICSE '18 - ESEC/FSE'18 | [Towards Practical Program Repair with On-Demand Candidate Generation](https://kaiyuanw.github.io/papers/paper8-icse18.pdf) - [SketchFix: A Tool for Automated Program Repair Approach using Lazy Candidate Generation](https://kaiyuanw.github.io/papers/paper12-fse18.pdf)
 SOFix | SANER'18 | [Mining StackOverflow for Program Repair](http://www.cs.sjtu.edu.cn/~zhonghao/paper/minstackoverflow.pdf)
 ssFix | ASE'17 | [Leveraging Syntax-Related Code for Automated Program Repair](http://cs.brown.edu/people/qxin/papers/repair_ase17_preprint.pdf)
+
+The list of repair tools repositories.
+
+1. ACS: https://github.com/Adobee/ACS
+2. ARJA: https://github.com/yyxhdy/arja
+3. CapGen: https://github.com/justinwm/CapGen
+4. JAID: https://bitbucket.org/maxpei/jaid/wiki/Home
+5. HistoricalFix: https://github.com/xuanbachle/bugfixes
+6. LSRepair: https://github.com/AutoProRepair/LSRepair
+7. ssFix: https://github.com/qixin5/ssFix/
+8. SketchFix: https://github.com/SketchFix/SketchFix
+9. S3: https://xuanbachle.github.io/semanticsrepair/
+10. GenProg4Java: https://github.com/squaresLab/genprog4java
+11. SimFix: https://github.com/xgdsmileboy/SimFix/
+12. VFix: https://github.com/vfix-npe/VFix
+13. sharpFix: https://github.com/sharpFix18/sharpFix
+14. kGenProg: https://github.com/kusumotolab/kGenProg
