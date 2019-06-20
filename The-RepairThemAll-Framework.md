@@ -2,7 +2,7 @@
 
 RepairThemAll is a framework that allows the execution of automatic program repair tools on benchmarks of bugs by providing an abstraction around the repair tools and the benchmarks.
 
-The list of tools available off-the-shelf with the framework are listed in the following [page](List-of-available-repair-tools)
+The list of tools available off-the-shelf with the framework are listed in the following [page](List-of-available-repair-tools).
 
 If you use RepairThemAll, please cite our paper:
 
